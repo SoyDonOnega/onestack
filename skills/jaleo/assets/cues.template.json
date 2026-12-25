@@ -1,0 +1,22 @@
+{
+  "_help": {
+    "video": "The video to sound, relative to this file.",
+    "out": "Where to write the result. null writes a new file next to the video, <video name>-jaleo (the picture is copied, not re-encoded).",
+    "length": "Length in seconds. null takes the video's own length.",
+    "gain_db": "Gain on the whole mix before the limiter.",
+    "limit": "Limiter ceiling, 0 to 1.",
+    "music": "null for no music, or file, db (level), fade_in and fade_out in seconds. The music plays to the last frame.",
+    "sounds": "One entry per sound name: file (a prepared clip) or synth (\"mallet\"), and means: the one meaning it carries.",
+    "cues": "t (seconds), sound, db (gain), and optional ss (start inside the clip), d (length), rate (speed and pitch), f (pitch in Hz of a synth cue), note (a comment).",
+    "credits": "One entry per file: file, title, author, url, licence and attribution (true if the licence asks for credit)."
+  },
+  "video": "video.mp4",
+  "out": null,
+  "length": null,
+  "gain_db": 8,
+  "limit": 0.85,
+  "music": null,
+  "sounds": {},
+  "cues": [],
+  "credits": []
+}

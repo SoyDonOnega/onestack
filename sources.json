@@ -1,0 +1,144 @@
+{
+  "note": "Third-party skills: where each one comes from and the version copied. After updating a skill, change its commit here. 'rename' maps an original file to its local name.",
+  "skills": [
+    {
+      "name": "full-send",
+      "repo": "t3dotgg/tstack",
+      "path": "skills/full-send",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "local": "skills/full-send"
+    },
+    {
+      "name": "full-stop",
+      "repo": "t3dotgg/tstack",
+      "path": "skills/full-stop",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "local": "skills/full-stop"
+    },
+    {
+      "name": "catch-up",
+      "repo": "t3dotgg/tstack",
+      "path": "skills/catch-up",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "local": "skills/catch-up"
+    },
+    {
+      "name": "babysit-pr",
+      "repo": "t3dotgg/tstack",
+      "path": "skills/babysit-pr",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "local": "skills/babysit-pr"
+    },
+    {
+      "name": "leaving-pr-comments",
+      "repo": "t3dotgg/tstack",
+      "path": "skills/leaving-pr-comments",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "local": "skills/leaving-pr-comments"
+    },
+    {
+      "name": "grill-me",
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity/grill-me",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "local": "skills/grill-me"
+    },
+    {
+      "name": "handoff",
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity/handoff",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "local": "skills/handoff"
+    },
+    {
+      "name": "retro",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/retro",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "local": "skills/retro"
+    },
+    {
+      "name": "wizard",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/wizard",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "local": "skills/wizard"
+    },
+    {
+      "name": "code-review",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/code-review",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "local": "skills/code-review"
+    },
+    {
+      "name": "diagnosing-bugs",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/diagnosing-bugs",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "local": "skills/diagnosing-bugs"
+    },
+    {
+      "name": "pstack",
+      "repo": "cursor/plugins",
+      "path": "pstack",
+      "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
+      "local": "skill-data/pstack"
+    },
+    {
+      "name": "blast-radius",
+      "repo": "cursor/plugins",
+      "path": "pstack/skills/blast-radius",
+      "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
+      "local": "skills/blast-radius"
+    },
+    {
+      "name": "reframe",
+      "repo": "cursor/plugins",
+      "path": "pstack/skills/reframe",
+      "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
+      "local": "skills/reframe"
+    },
+    {
+      "name": "in-your-own-words",
+      "repo": "cursor/plugins",
+      "path": "pstack/skills/in-your-own-words",
+      "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
+      "local": "skills/in-your-own-words"
+    },
+    {
+      "name": "property-based-testing",
+      "repo": "trailofbits/skills",
+      "path": "plugins/property-based-testing/skills/property-based-testing",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "local": "skills/property-based-testing"
+    },
+    {
+      "name": "break-ui",
+      "repo": "emilkowalski/skills",
+      "path": "skills/break-ui",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "local": "skills/break-ui"
+    },
+    {
+      "name": "grill-me (grilling)",
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity/grilling",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "local": "skills/grill-me",
+      "rename": {
+        "SKILL.md": "GRILLING.md"
+      }
+    },
+    {
+      "name": "retro (writing-for-agents)",
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity/writing-for-agents",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "local": "skills/retro/writing-for-agents",
+      "rename": {
+        "SKILL.md": "GUIDE.md"
+      }
+    }
+  ]
+}
