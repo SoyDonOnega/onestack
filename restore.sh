@@ -1,6 +1,6 @@
 #!/bin/bash
 # Installs the skills of this repo on a Mac. It never replaces a skill that is already installed.
-# On José's Mac it also turns on the two tasks: the hourly copy and the check for new versions.
+# On One's Mac it also turns on the two tasks: the hourly copy and the check for new versions.
 set -euo pipefail
 REPO="$(cd "$(dirname "$0")" && pwd)"
 C="$HOME/.claude"

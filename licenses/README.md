@@ -11,6 +11,6 @@ This repo includes work by other people. Each part keeps its license. What was c
 | `break-ui` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | [MIT](emilkowalski-skills-MIT.txt) |
 | `kanvas` | [XMihura/Kanvas](https://github.com/XMihura/Kanvas) | [MIT](kanvas-MIT.txt) |
 | `fresh-eyes`, adapted from `egm-lite` | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | [Apache-2.0](../skills/fresh-eyes/LICENSE) |
-| `prototype`, based on Matt Pocock's | José | [MIT](../skills/prototype/LICENSE) |
-| `inspo`, `mybad`, `toolkit`, `motion`, `jaleo` | José | MIT, in each folder |
-| `naveta` | José, from [Naveta](https://github.com/SoyDonOnega/naveta) | MIT |
+| `prototype`, based on Matt Pocock's | One | [MIT](../skills/prototype/LICENSE) |
+| `inspo`, `mybad`, `toolkit`, `motion`, `jaleo` | One | MIT, in each folder |
+| `naveta` | One, from [Naveta](https://github.com/SoyDonOnega/naveta) | MIT |

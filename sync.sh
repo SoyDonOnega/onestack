@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copies the skills installed on José's Mac to this PUBLIC repo and pushes the changes.
+# Copies the skills installed on One's Mac to this PUBLIC repo and pushes the changes.
 # Runs every hour and when a skill is added or removed (com.onega.skills-sync). One way only: Mac to repo.
 # A skill is published only when the README has a row that links to skills/<name>.
 set -uo pipefail

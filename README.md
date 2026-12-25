@@ -51,11 +51,11 @@ Before any code. Pick one or two, not all of them.
 |---|---|---|---|---|
 | [`/in-your-own-words`](skills/in-your-own-words) | Claude restates what it thinks you want and which problem you are solving | The request is short, vague or easy to misread | If there are real decisions, use `/grill-me` | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/in-your-own-words) |
 | [`/reframe`](skills/reframe) | Teaches the expert terms for what you are building, borrows terms from nearby fields and rewrites your description with them | You can describe the idea but do not know what it is called | It gives words, not a method: for that, `/toolkit` | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/reframe) |
-| [`/inspo`](skills/inspo) | Finds similar GitHub repos, projects and X posts and explains how each one helps | You suspect somebody has already built it | It uses a paid API if there is an xAI key. `--x script` and `--x browser` are free | José |
+| [`/inspo`](skills/inspo) | Finds similar GitHub repos, projects and X posts and explains how each one helps | You suspect somebody has already built it | It uses a paid API if there is an xAI key. `--x script` and `--x browser` are free | One |
 | [`/grill-me`](skills/grill-me) | Interviews you in rounds, with a recommended answer for every question | A plan has open decisions | Too much for a small and obvious change | [Matt Pocock](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me) |
-| [`/mybad`](skills/mybad) | Tries to prove you wrong with data, using an isolated subagent that looks for contrary evidence | A decision is expensive to undo or rests on a claim nobody has checked | Not for questions of taste | José |
-| [`/toolkit`](skills/toolkit) | Works out how a leading professional would do the task and compares it with what Claude would do by default | You are new to the field or want better than the default approach | It waits for your OK before any work | José |
-| [`/prototype`](skills/prototype) | Builds one HTML file with five different versions of a feature inside a working replica of your app | You need to see or click the idea to decide | Screens only, not rules or states. It may capture your whole screen: close private windows. It changes the project only if you ask | José, based on [Matt Pocock's](https://github.com/mattpocock/skills/tree/main/skills/engineering/prototype) |
+| [`/mybad`](skills/mybad) | Tries to prove you wrong with data, using an isolated subagent that looks for contrary evidence | A decision is expensive to undo or rests on a claim nobody has checked | Not for questions of taste | One |
+| [`/toolkit`](skills/toolkit) | Works out how a leading professional would do the task and compares it with what Claude would do by default | You are new to the field or want better than the default approach | It waits for your OK before any work | One |
+| [`/prototype`](skills/prototype) | Builds one HTML file with five different versions of a feature inside a working replica of your app | You need to see or click the idea to decide | Screens only, not rules or states. It may capture your whole screen: close private windows. It changes the project only if you ask | One, based on [Matt Pocock's](https://github.com/mattpocock/skills/tree/main/skills/engineering/prototype) |
 
 ### Build and debug
 
@@ -75,7 +75,7 @@ Most work needs none of these: a normal conversation is enough.
 | Skill | What it does | Use it when | Watch out | Source |
 |---|---|---|---|---|
 | [`/code-review`](skills/code-review) | Runs two reviewers in parallel: one checks the repo standards, the other checks the change against what was asked | A change matters and you are about to ship it | Give it the starting point and the plan, for example `/code-review main plan.md`: without a written plan it checks only the standards. It reports and does not fix. It does not look for data failures: that is `/fresh-eyes` | [Matt Pocock](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review) |
-| [`/fresh-eyes`](skills/fresh-eyes) | Gives a plan or a change to a reviewer that has not seen the conversation, to look for real failures | A feature saves data, converts data or has several states | About 100,000 Sonnet tokens per review in a real project. Not for small fixes | José, adapted from [Google's EGM](https://github.com/google/elephant-goldfish-model) |
+| [`/fresh-eyes`](skills/fresh-eyes) | Gives a plan or a change to a reviewer that has not seen the conversation, to look for real failures | A feature saves data, converts data or has several states | About 100,000 Sonnet tokens per review in a real project. Not for small fixes | One, adapted from [Google's EGM](https://github.com/google/elephant-goldfish-model) |
 | [`/blast-radius`](skills/blast-radius) | Looks for what the change breaks elsewhere and proves the key safety fact by running code | A small diff touches shared code, stored data or a public format | Not worth it for an isolated change | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/blast-radius) |
 | [`/property-based-testing`](skills/property-based-testing) | Tests a rule against many generated inputs instead of a few examples | Calculations, amounts, parsers, imports, sorting or validation | Not for screens or code without a clear rule | [Trail of Bits](https://github.com/trailofbits/skills/tree/main/plugins/property-based-testing) |
 | [`/break-ui`](skills/break-ui) | Fills a screen with the worst realistic data: long names, empty lists, missing fields, huge numbers | A screen looks right with demo data | It judges resistance, not design. It fixes only when you ask | [Emil Kowalski](https://github.com/emilkowalski/skills/tree/main/skills/break-ui) |
@@ -107,8 +107,8 @@ Video first, sound after.
 
 | Skill | What it does | Use it when | Watch out | Source |
 |---|---|---|---|---|
-| [`/motion`](skills/motion) | Turns a topic into an explainer video with sources and optional voice | A process, rule or idea is easier to watch than to read | With voice, it sends the script to Microsoft. For private topics ask for the Mac voice | José |
-| [`/jaleo`](skills/jaleo) | Adds sound effects and music to a finished video, with one sound per meaning | The picture is final | The result is a new file, `<video>-jaleo`, without the audio the video already had. With narration, ask it to include the voice | José |
+| [`/motion`](skills/motion) | Turns a topic into an explainer video with sources and optional voice | A process, rule or idea is easier to watch than to read | With voice, it sends the script to Microsoft. For private topics ask for the Mac voice | One |
+| [`/jaleo`](skills/jaleo) | Adds sound effects and music to a finished video, with one sound per meaning | The picture is final | The result is a new file, `<video>-jaleo`, without the audio the video already had. With narration, ask it to include the voice | One |
 
 ### Workspaces
 
@@ -117,7 +117,7 @@ They open something beside the conversation.
 | Skill | What it does | Use it when | Watch out | Source |
 |---|---|---|---|---|
 | [`/kanvas`](skills/kanvas) | Opens the project board and turns on Kanvas mode in this thread | You want to work from the board | It stays on in the thread until you say otherwise | Comes with Kanvas |
-| [`/naveta`](skills/naveta) | Opens your notes as editable pages next to the chat | You want to read or edit notes while you talk to Claude | It needs Naveta: run `/naveta setup` the first time | José, from [Naveta](https://github.com/SoyDonOnega/naveta) |
+| [`/naveta`](skills/naveta) | Opens your notes as editable pages next to the chat | You want to read or edit notes while you talk to Claude | It needs Naveta: run `/naveta setup` the first time | One, from [Naveta](https://github.com/SoyDonOnega/naveta) |
 
 ## Requirements
 
