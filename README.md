@@ -1,18 +1,18 @@
 # OneStack
 
-The 27 skills I use with Claude Code: what each one does, when to use it and how they work together. This repo holds the guide and a copy of every skill, updated automatically. The skills by other people keep [their licenses](licenses).
+The 28 skills I use with Claude Code: what each one does, when to use it and how they work together. This repo holds the guide and a copy of every skill, updated automatically. The skills by other people keep [their licenses](licenses).
 
 ## Basics
 
 - **A skill is a folder of instructions** that Claude reads when it needs them. They are installed in `~/.claude/skills` and work in every project.
-- **25 run only when you type them.** Write `/` and the name. They add nothing to a conversation until then.
+- **26 run only when you type them.** Write `/` and the name. They add nothing to a conversation until then.
 - **2 also start by themselves:** `babysit-pr` when you ask Claude to watch a PR and `leaving-pr-comments` when Claude comments on GitHub.
 - **Most work needs very few.** For a small change, write the request and add `/full-send`: it also builds.
 
 | Stage | Skills |
 |---|---|
 | [Clarify and decide](#clarify-and-decide) | `in-your-own-words` · `reframe` · `inspo` · `grill-me` · `mybad` · `toolkit` · `prototype` |
-| [Build and debug](#build-and-debug) | `poteto-mode` · `diagnosing-bugs` · `create-verification-skill` · `wizard` |
+| [Build and debug](#build-and-debug) | `poteto-mode` · `diagnosing-bugs` · `create-verification-skill` · `wizard` · `deslop-ui` |
 | [Review](#review) | `code-review` · `blast-radius` · `property-based-testing` · `break-ui` · `fresh-eyes` |
 | [Ship](#ship) | `full-send` · `full-stop` · `babysit-pr` · `leaving-pr-comments` |
 | [Resume, hand over and learn](#resume-hand-over-and-learn) | `catch-up` · `handoff` · `retro` |
@@ -31,7 +31,7 @@ The 27 skills I use with Claude Code: what each one does, when to use it and how
 | **Important bet** | `/grill-me` → `/mybad` → `/toolkit` → build |
 | **Feature that saves data** | `/grill-me` → `/fresh-eyes plan` → build → `/fresh-eyes diff` → `/full-send` |
 | **Hard bug** | `/diagnosing-bugs` → `/blast-radius` → `/full-send` → `/retro` |
-| **New screen** | `/prototype` → build → `/break-ui` → "fix all" → `/full-send` |
+| **New screen** | `/prototype` → build → `/deslop-ui` → `/break-ui` → "fix all" → `/full-send` |
 | **Calculations, amounts or data imports** | build → `/property-based-testing` → `/blast-radius` → `/full-send` |
 | **Large or hard work** | `/grill-me` → `/poteto-mode` |
 | **New project** | `/wizard` if there are keys or dashboards → `/create-verification-skill` once the app starts |
@@ -67,6 +67,7 @@ Most work needs none of these: a normal conversation is enough.
 | [`/diagnosing-bugs`](skills/diagnosing-bugs) | Makes Claude build a reliable way to reproduce the bug before looking for its cause | A bug resists, comes and goes or is a slowdown | Not needed when the cause is clear | [Matt Pocock](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs) |
 | [`/create-verification-skill`](skills/create-verification-skill) | Creates a skill inside the project that drives the app the way a user does | A project has no scripted way to prove that it works | Once per project, when the app already starts | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/create-verification-skill) |
 | [`/wizard`](skills/wizard) | Writes a script that walks you through steps only you can do: keys, dashboards, one-off migrations | A setup has manual steps in several websites | Not for steps that Claude can do itself | [Matt Pocock](https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard) |
+| [`/deslop-ui`](skills/deslop-ui) | Removes what makes a screen look AI-generated: extra text, borders, badges, decoration and inconsistent details | A screen works but feels busy or generic | It changes the screen, it does not only report. It cleans up and does not look for a new visual style. To test it with difficult data, `/break-ui` | [Grant Evans](https://github.com/gwevans/skills/tree/main/skills/deslop-ui) |
 
 ### Review
 
@@ -161,7 +162,7 @@ Copying a skill again from its source loses these changes, so they must be repea
 
 | Skill | Change |
 |---|---|
-| `/full-send`, `/full-stop`, `/catch-up`, `/wizard`, `/code-review`, `/diagnosing-bugs`, `/property-based-testing`, `/break-ui` | `disable-model-invocation: true`, so that they run only when typed |
+| `/full-send`, `/full-stop`, `/catch-up`, `/wizard`, `/code-review`, `/diagnosing-bugs`, `/property-based-testing`, `/break-ui`, `/deslop-ui` | `disable-model-invocation: true`, so that they run only when typed |
 | `babysit-pr` | `pr-wait` accepts `--reviewer`, `--grace` and `--timeout` and no longer waits forever |
 | `/grill-me` | Includes `grilling`, the skill it depends on |
 | `/retro` | Includes `writing-for-agents`, the skill it depends on |
@@ -169,3 +170,4 @@ Copying a skill again from its source loses these changes, so they must be repea
 | `/poteto-mode`, `/create-verification-skill` | Short files that read the pstack library |
 | `/blast-radius` | Says where to find the four pstack skills it mentions |
 | `/break-ui` | No longer recommends two skills that are not installed |
+| `/deslop-ui` | Adds rules from [gokhan's "How to unslop your UI" videos](https://x.com/gkurttech/status/2137095387035128179) and their replies, an accessibility section and visible help in forms. It changes nothing on a screen that is already fine |

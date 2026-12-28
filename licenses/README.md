@@ -9,6 +9,7 @@ This repo includes work by other people. Each part keeps its license. What was c
 | `skill-data/pstack`, `poteto-mode`, `create-verification-skill`, `blast-radius`, `reframe`, `in-your-own-words` | [pstack](https://github.com/cursor/plugins/tree/main/pstack) | [MIT](pstack-MIT.txt) |
 | `property-based-testing` | [trailofbits/skills](https://github.com/trailofbits/skills) | [CC BY-SA 4.0](trailofbits-skills-CC-BY-SA-4.0.txt) |
 | `break-ui` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | [MIT](emilkowalski-skills-MIT.txt) |
+| `deslop-ui` | [gwevans/skills](https://github.com/gwevans/skills) | [MIT](gwevans-skills-MIT.txt) |
 | `kanvas` | [XMihura/Kanvas](https://github.com/XMihura/Kanvas) | [MIT](kanvas-MIT.txt) |
 | `fresh-eyes`, adapted from `egm-lite` | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | [Apache-2.0](../skills/fresh-eyes/LICENSE) |
 | `prototype`, based on Matt Pocock's | One | [MIT](../skills/prototype/LICENSE) |

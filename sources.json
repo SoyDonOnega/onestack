@@ -121,6 +121,13 @@
       "local": "skills/break-ui"
     },
     {
+      "name": "deslop-ui",
+      "repo": "gwevans/skills",
+      "path": "skills/deslop-ui",
+      "commit": "0215c2b578d84263fdcf993e3200d635beeb04e6",
+      "local": "skills/deslop-ui"
+    },
+    {
       "name": "grill-me (grilling)",
       "repo": "mattpocock/skills",
       "path": "skills/productivity/grilling",
