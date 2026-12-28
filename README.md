@@ -67,7 +67,7 @@ Most work needs none of these: a normal conversation is enough.
 | [`/diagnosing-bugs`](skills/diagnosing-bugs) | Makes Claude build a reliable way to reproduce the bug before looking for its cause | A bug resists, comes and goes or is a slowdown | Not needed when the cause is clear | [Matt Pocock](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs) |
 | [`/create-verification-skill`](skills/create-verification-skill) | Creates a skill inside the project that drives the app the way a user does | A project has no scripted way to prove that it works | Once per project, when the app already starts | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/create-verification-skill) |
 | [`/wizard`](skills/wizard) | Writes a script that walks you through steps only you can do: keys, dashboards, one-off migrations | A setup has manual steps in several websites | Not for steps that Claude can do itself | [Matt Pocock](https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard) |
-| [`/deslop-ui`](skills/deslop-ui) | Removes what makes a screen look AI-generated: extra text, borders, badges, decoration and inconsistent details | A screen works but feels busy or generic | It changes the screen, it does not only report. It cleans up and does not look for a new visual style. To test it with difficult data, `/break-ui` | [Grant Evans](https://github.com/gwevans/skills/tree/main/skills/deslop-ui) |
+| [`/deslop-ui`](skills/deslop-ui) | Removes what makes a screen look AI-generated: extra text, borders, badges, decoration and inconsistent details | A screen works but feels busy or generic | It shows one canvas with the before and after of every screen and waits for your OK before it changes anything. It cleans up and does not look for a new visual style. To test it with difficult data, `/break-ui` | [Grant Evans](https://github.com/gwevans/skills/tree/main/skills/deslop-ui) |
 
 ### Review
 
@@ -170,4 +170,4 @@ Copying a skill again from its source loses these changes, so they must be repea
 | `/poteto-mode`, `/create-verification-skill` | Short files that read the pstack library |
 | `/blast-radius` | Says where to find the four pstack skills it mentions |
 | `/break-ui` | No longer recommends two skills that are not installed |
-| `/deslop-ui` | Adds rules from [gokhan's "How to unslop your UI" videos](https://x.com/gkurttech/status/2137095387035128179) and their replies, an accessibility section and visible help in forms. It changes nothing on a screen that is already fine |
+| `/deslop-ui` | Adds rules from [gokhan's "How to unslop your UI" videos](https://x.com/gkurttech/status/2137095387035128179) and their replies, an accessibility section and visible help in forms. It changes nothing on a screen that is already fine. Before touching an existing screen it shows a before and after canvas and waits for approval |
