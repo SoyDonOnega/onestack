@@ -6,9 +6,24 @@ disable-model-invocation: true
 
 # Deslop UI
 
-Apply these rules to every UI you build or change. To clean up an existing screen, check it against each section, fix each violation, then delete more. Fix only what you can point to. If the screen is already fine, say so and change nothing.
+Apply these rules to every UI you build or change. To clean up an existing screen, check it against each section, show the before and after canvas, wait for the user's OK, then fix each violation and delete more. Fix only what you can point to. If the screen is already fine, say so and change nothing.
 
 If the project's own design rules conflict with these, follow the project.
+
+## Before and after canvas
+
+Before changing any existing screen, show the user a canvas with the before and the after. Do not edit a project file until they approve it, even for a small change or when another skill or request says to build straight away. A new screen has no before, so it needs no canvas.
+
+1. **List the screens** the change touches, including sibling pages that share the component.
+2. **Build one canvas for all of them:** a single self-contained HTML file in the temp folder, outside the project. Never make one file per screen.
+   - One section per screen, stacked vertically in the order the user meets them, with the screen's name as its heading.
+   - In each section, the before on the left and the after on the right, labeled, at the same scale and with the same data. If they are too wide to read side by side, put the after below the before.
+   - Under each pair, a short list of what changes and why. Include anything you remove.
+3. **Before:** a real screenshot of the current screen, embedded in the file. If the app cannot run, build a faithful replica from the code and label it as a replica.
+4. **After:** the same screen with the fixes applied, built in the canvas with the project's own styles, components and copy. Show the full screen, not only the part that changes, and nothing the real code could not do.
+5. **Check it, then show it:** serve the folder on `127.0.0.1`, open it in the built-in browser if there is one, check that every screen renders and is readable, then give the link. Never publish it: screenshots can hold private data.
+6. **Wait.** Ask which screens to apply. If the user asks for adjustments, update the same canvas and ask again.
+7. **Apply only what was approved.** Compare the finished screens with the canvas and say where they differ. If a new visible change comes up while coding, add it to the canvas and ask first.
 
 ## Text
 
@@ -90,5 +105,5 @@ If the project's own design rules conflict with these, follow the project.
 - Before designing a new screen, check how 2 or 3 real apps solve it.
 - For a large redesign, draw about 3 structurally different options in a design tool (Paper, Figma, Subframe) if one is available, then wait for a choice before coding.
 - If there are any helpful design MCPs installed, then use those to do product research.
-- Critique your own screen, then delete more, before showing it.
+- Critique your own screen, then delete more, before showing it. For an existing screen, do this on the after in the canvas.
 - When removing UI, clean up any obsolete plumbing and zombie code.
