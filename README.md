@@ -1,4 +1,4 @@
-# OneStack
+<h1><img src="docs/logo.png" alt="" width="40" height="40" align="top"> OneStack</h1>
 
 The 28 skills I use with Claude Code: what each one does, when to use it and how they work together. This repo holds the guide and a copy of every skill, updated automatically. The skills by other people keep [their licenses](licenses).
 
