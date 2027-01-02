@@ -1,7 +1,6 @@
 ---
 name: catch-up
-description: Trigger this if the user says 'catch up' or 'catch me up'.
-disable-model-invocation: true
+description: Only when the user types /catch-up or asks for the catch-up skill by name, never on your own initiative. Trigger this if the user says 'catch up' or 'catch me up'.
 ---
 
 # Catch Up

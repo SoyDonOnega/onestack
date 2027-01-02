@@ -1,7 +1,7 @@
 ---
 name: mybad
 description: >-
-  Tries to prove the user wrong on any claim, position or decision, on any topic: states
+  Only when the user types /mybad or asks for the mybad skill by name, never on your own initiative. Tries to prove the user wrong on any claim, position or decision, on any topic: states
   its strongest version, breaks it into checkable claims, has an isolated refuter hunt
   for data that contradicts each one, checks the numbers and returns a verdict per claim
   with confidence. Built on data, not opinion. Use when the user runs /mybad with a
@@ -9,7 +9,6 @@ description: >-
 license: MIT
 compatibility: Needs web search and the ability to spawn an isolated subagent.
 argument-hint: "[claim, position or decision]"
-disable-model-invocation: true
 ---
 
 # Mybad

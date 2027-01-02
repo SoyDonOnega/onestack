@@ -1,14 +1,13 @@
 ---
 name: jaleo
 description: >-
-  Adds sound to a finished video: a meaning map of its beats, one sound per meaning, free
+  Only when the user types /jaleo or asks for the jaleo skill by name, never on your own initiative. Adds sound to a finished video: a meaning map of its beats, one sound per meaning, free
   sources (CC0 first, synthesized when nothing fits), cues timed from the video's own data
   and a mix that runs again after every new export. Use when the user runs /jaleo {video}
   [notes], or asks to add sound effects or music to a video they made.
 license: MIT
 compatibility: ffmpeg and ffprobe on PATH, Python 3.10+, network to fetch sounds
 argument-hint: "<video> [notes]"
-disable-model-invocation: true
 ---
 
 # Jaleo

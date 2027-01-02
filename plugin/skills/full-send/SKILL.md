@@ -1,7 +1,6 @@
 ---
 name: full-send
-description: Trigger this if the user says 'full send'.
-disable-model-invocation: true
+description: Only when the user types /full-send or asks for the full-send skill by name, never on your own initiative. Trigger this if the user says 'full send'.
 ---
 
 # Full Send

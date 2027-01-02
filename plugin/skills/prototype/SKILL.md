@@ -1,14 +1,13 @@
 ---
 name: prototype
 description: >-
-  Builds a throwaway prototype of a new feature: a single self-contained HTML file with
+  Only when the user types /prototype or asks for the prototype skill by name, never on your own initiative. Builds a throwaway prototype of a new feature: a single self-contained HTML file with
   several radically different versions of the feature, each integrated into a working
   replica of the app it will live in, switchable from a floating bar. If the user then
   asks, folds only the chosen version into the real code, cleanly. Use when the user runs
   /prototype {feature} to see how a new feature would look and work inside their app.
 license: MIT
 argument-hint: "<feature to add>"
-disable-model-invocation: true
 ---
 
 # Prototype
