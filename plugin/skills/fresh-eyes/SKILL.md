@@ -1,11 +1,12 @@
 ---
 name: fresh-eyes
 description: >-
-  Only when the user types /fresh-eyes or asks for the fresh-eyes skill by name, never on your own initiative. Has a reviewer that has not seen the conversation look for real failures, first in the
+  Has a reviewer that has not seen the conversation look for real failures, first in the
   plan of a feature and then in its diff: lost or corrupted data, wrong results, states the
   tests do not cover. Use when the user runs /fresh-eyes [plan | diff] [target].
 license: Apache-2.0
 argument-hint: "[plan | diff] [file, PR or starting commit]"
+disable-model-invocation: true
 ---
 
 # Fresh eyes

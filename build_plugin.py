@@ -3,8 +3,6 @@
 
 sync.sh runs it after every copy. Never edit plugin/ by hand. What changes from skills/:
 - <word> becomes {word} in descriptions, because claude.ai rejects angle brackets there.
-- "disable-model-invocation: true" becomes a sentence in the description, because that line hides the
-  skill from Claude, and in claude.ai projects Claude is the one that has to start it.
 - The paths to the pstack library point inside the plugin, not at the Mac.
 The version goes up by itself when something changes.
 """
@@ -20,8 +18,6 @@ OUT = REPO / "plugin"
 MANIFEST = ".claude-plugin/plugin.json"
 LIBRARY = "~/.claude/skill-data/pstack"
 IN_PLUGIN = "${CLAUDE_SKILL_DIR}/../../skill-data/pstack"
-MANUAL = "disable-model-invocation: true\n"
-MAX_DESCRIPTION = 1024  # the limit in claude.ai
 JUNK = shutil.ignore_patterns("__pycache__", ".DS_Store", "node_modules", ".env*")
 
 
@@ -35,21 +31,8 @@ def adapt(text, name):
             inside = line.startswith("description:")
         lines.append(re.sub(r"<([^<>]*)>", r"{\1}", line) if inside else line)
     head = "".join(lines)
-    if MANUAL in head:
-        head = only_when_named(head.replace(MANUAL, ""), name)
     body = parts[2].replace("Expand `~` to an absolute path", "Write it as an absolute path")
     return f"---\n{head}---\n{body.replace(LIBRARY, IN_PLUGIN)}"
-
-
-def only_when_named(head, name):
-    rule = f"Only when the user types /{name} or asks for the {name} skill by name, never on your own initiative. "
-    new, n = re.subn(r"^(description: (?:>-\n +|[\"'])?)", lambda m: m[1] + rule, head, count=1, flags=re.M)
-    if n != 1:
-        sys.exit(f"{name}: SKILL.md has no description")
-    text = re.search(r"^description: (.*(?:\n[ \t].*)*)", new, flags=re.M)[1]
-    if len(text) > MAX_DESCRIPTION:
-        sys.exit(f"{name}: the description is {len(text)} characters in the plugin, over {MAX_DESCRIPTION}")
-    return new
 
 
 def files(root):

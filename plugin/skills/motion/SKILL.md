@@ -1,13 +1,14 @@
 ---
 name: motion
 description: >-
-  Only when the user types /motion or asks for the motion skill by name, never on your own initiative. Turns any topic (a rule, a process, an algorithm, an architecture, a concept) into an explainer
+  Turns any topic (a rule, a process, an algorithm, an architecture, a concept) into an explainer
   motion: one self-contained, deterministic HTML video with sourced claims, optional free
   voice-over and MP4 export. Black-and-white house style by default, configurable. Use when the
   user runs /motion {topic} [sources] [--format 16:9|9:16|1:1] [--voice] [--style {brand or tokens}].
 license: MIT
 compatibility: Node 18+. check and render download Playwright once into a private cache; --mp4 needs ffmpeg; --voice needs uv and network for edge-tts (default), or macOS `say` or Piper (local).
 argument-hint: "<topic> [sources] [--format 16:9|9:16|1:1] [--voice] [--style <brand>]"
+disable-model-invocation: true
 ---
 
 # Motion

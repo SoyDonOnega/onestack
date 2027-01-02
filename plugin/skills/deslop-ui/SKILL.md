@@ -1,6 +1,7 @@
 ---
 name: deslop-ui
-description: Only when the user types /deslop-ui or asks for the deslop-ui skill by name, never on your own initiative. Remove AI slop from UI and keep it out. Use when building, designing, restyling, reviewing, or cleaning up any user interface, including pages, components, forms, tables, charts, and UI copy, or when asked to "deslop" a screen.
+description: Remove AI slop from UI and keep it out. Use when building, designing, restyling, reviewing, or cleaning up any user interface, including pages, components, forms, tables, charts, and UI copy, or when asked to "deslop" a screen.
+disable-model-invocation: true
 ---
 
 # Deslop UI

@@ -1,6 +1,7 @@
 ---
 name: create-verification-skill
-description: "Only when the user types /create-verification-skill or asks for the create-verification-skill skill by name, never on your own initiative. Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior."
+description: "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior."
+disable-model-invocation: true
 ---
 
 The full skill is in the pstack library at `${CLAUDE_SKILL_DIR}/../../skill-data/pstack`, which is not installed as a plugin. First read the Claude Code adapter, `${CLAUDE_SKILL_DIR}/../../skill-data/pstack/docs/harness/claude-code.md`, once per session: it maps the Cursor names in pstack skills to Claude Code. Then read `${CLAUDE_SKILL_DIR}/../../skill-data/pstack/skills/create-verification-skill/SKILL.md` and follow it for the user's request. Resolve every relative path from that file's folder.

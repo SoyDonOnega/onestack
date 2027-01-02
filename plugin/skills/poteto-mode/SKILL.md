@@ -1,6 +1,7 @@
 ---
 name: poteto-mode
-description: Only when the user types /poteto-mode or asks for the poteto-mode skill by name, never on your own initiative. poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style.
+description: poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style.
+disable-model-invocation: true
 icon: crown
 color: yellow
 ---
