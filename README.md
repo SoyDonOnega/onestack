@@ -5,6 +5,7 @@ The 28 skills I use with Claude Code: what each one does, when to use it and how
 ## Basics
 
 - **A skill is a folder of instructions** that Claude reads when it needs them. They are installed in `~/.claude/skills` and work in every project.
+- **They also work as a plugin**, for Claude on the web, on the phone and in the cloud: see [Install as a plugin](#install-as-a-plugin).
 - **26 run only when you type them.** Write `/` and the name. They add nothing to a conversation until then.
 - **2 also start by themselves:** `babysit-pr` when you ask Claude to watch a PR and `leaving-pr-comments` when Claude comments on GitHub.
 - **Most work needs very few.** For a small change, write the request and add `/full-send`: it also builds.
@@ -151,6 +152,12 @@ git clone https://github.com/SoyDonOnega/onestack ~/src/onestack && ~/src/onesta
 ```
 
 It does not replace skills already on that Mac.
+
+### Install as a plugin
+
+This repo is also a plugin marketplace, so the skills reach a Claude account and not only a Mac. In [Customize > Plugins](https://claude.ai/customize/plugins) choose **Add > Add marketplace**, type `SoyDonOnega/onestack`, add the `onestack` plugin and turn on **Sync automatically**. As a plugin, each command carries its name: `/onestack:full-send`.
+
+[`build_plugin.py`](build_plugin.py) generates [`plugin`](plugin) from `skills` and `skill-data`, and `sync.sh` runs it on every copy. Never edit `plugin`. Skills that need something on the Mac, such as `/kanvas` and `/naveta`, do not work in the cloud.
 
 ### New versions
 

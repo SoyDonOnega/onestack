@@ -1,0 +1,12 @@
+{
+  "name": "onestack",
+  "owner": { "name": "One" },
+  "description": "The skills One uses with Claude Code.",
+  "plugins": [
+    {
+      "name": "onestack",
+      "source": "./plugin",
+      "description": "All the OneStack skills, updated from One's Mac."
+    }
+  ]
+}
