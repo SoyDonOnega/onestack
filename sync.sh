@@ -48,6 +48,7 @@ found=$(grep -v '^[[:space:]]*$' "$WORDS" | grep -rlIiF -f - "$NEW" README.md UP
 mkdir -p skills skill-data
 rsync -a --delete "$NEW/skills/" skills/ || stop "No se han podido copiar las skills"
 rsync -a --delete "$NEW/skill-data/" skill-data/ || stop "No se ha podido copiar pstack"
+python3 build_plugin.py || stop "No se ha podido generar el plugin"
 
 # Say once which skills are installed but not published
 if [ "$waiting" != "$(cat .git/skills-waiting 2>/dev/null)" ]; then
@@ -55,11 +56,12 @@ if [ "$waiting" != "$(cat .git/skills-waiting 2>/dev/null)" ]; then
   echo "$waiting" > .git/skills-waiting
 fi
 
-git add -A -f -- skills skill-data || stop "No se han podido preparar los cambios"
-if ! git diff --cached --quiet -- skills skill-data; then
+git add -A -f -- skills skill-data plugin || stop "No se han podido preparar los cambios"
+if ! git diff --cached --quiet -- skills skill-data plugin; then
   what=$(git diff --cached --name-only -- skills skill-data | cut -d/ -f2 | sort -u | paste -sd ' ' -)
+  what="${what:-plugin}"
   git -c user.name=SoyDonOnega -c user.email=179949984+SoyDonOnega@users.noreply.github.com \
-    commit -q -m "Update skills: $what" -- skills skill-data || stop "No se ha podido guardar la copia"
+    commit -q -m "Update skills: $what" -- skills skill-data plugin || stop "No se ha podido guardar la copia"
   say "guardado: $what"
 fi
 

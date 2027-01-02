@@ -1,0 +1,10 @@
+{
+  "name": "onestack",
+  "version": "1.0.0",
+  "description": "The 28 skills One uses with Claude Code.",
+  "author": {
+    "name": "One",
+    "url": "https://github.com/SoyDonOnega"
+  },
+  "repository": "https://github.com/SoyDonOnega/onestack"
+}
