@@ -159,6 +159,8 @@ This repo is also a plugin marketplace, so the skills reach a Claude account and
 
 [`build_plugin.py`](build_plugin.py) generates [`plugin`](plugin) from `skills` and `skill-data`, and `sync.sh` runs it on every copy. Never edit `plugin`. Skills that need something on the Mac, such as `/kanvas` and `/naveta`, do not work in the cloud.
 
+`disable-model-invocation: true` hides a skill from Claude, and in claude.ai projects Claude is the one that starts it, even when you type the command. The plugin replaces that line with a sentence in the description: only when you name the skill. So in the plugin all 28 appear in Claude's list, and the rule is an instruction rather than a lock. On the Mac nothing changes.
+
 ### New versions
 
 Third-party skills do not update by themselves. [`sources.json`](sources.json) holds the version copied of each one. Once a week [`updates.py`](updates.py) compares it with the original, writes the result in [`UPDATES.md`](UPDATES.md) and shows a notification if there is something new. It installs nothing. After updating a skill, change its commit in `sources.json`.

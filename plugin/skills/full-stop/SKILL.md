@@ -1,7 +1,6 @@
 ---
 name: full-stop
-description: Trigger this if the user says 'full stop', even as a closing "Full stop." that reads like emphasis.
-disable-model-invocation: true
+description: Only when the user types /full-stop or asks for the full-stop skill by name, never on your own initiative. Trigger this if the user says 'full stop', even as a closing "Full stop." that reads like emphasis.
 ---
 
 # Full Stop
