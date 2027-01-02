@@ -1,12 +1,13 @@
 ---
 name: inspo
 description: >-
-  Only when the user types /inspo or asks for the inspo skill by name, never on your own initiative. Finds similar GitHub repos, projects and X posts as starting context for something the
+  Finds similar GitHub repos, projects and X posts as starting context for something the
   user wants to build or do, and explains why and how each one helps. Does not implement
   the idea. Use when the user runs /inspo {what they want to do}.
 license: MIT
 compatibility: Requires the gh CLI (authenticated) and network access. X search runs through the xAI API (paid, key required), a local Playwright script with uv and Chrome signed in to X (free), or a browser signed in to X (free).
 argument-hint: "[--x api|script|browser] <what you want to build or do>"
+disable-model-invocation: true
 ---
 
 # Inspo

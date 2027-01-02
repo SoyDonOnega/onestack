@@ -1,6 +1,7 @@
 ---
 name: kanvas
-description: Only when the user types /kanvas or asks for the kanvas skill by name, never on your own initiative. Turn on Kanvas mode for this thread and open the current project's board. Only when the user types /kanvas.
+description: Turn on Kanvas mode for this thread and open the current project's board. Only when the user types /kanvas.
+disable-model-invocation: true
 ---
 
 # Kanvas mode

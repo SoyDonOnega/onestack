@@ -1,7 +1,7 @@
 ---
 name: toolkit
 description: >-
-  Only when the user types /toolkit or asks for the toolkit skill by name, never on your own initiative. Before work starts on a task, works out how a field-leading professional would do it:
+  Before work starts on a task, works out how a field-leading professional would do it:
   extracts the techniques and tools they use from real exemplars, compares them with the
   approach the agent would take by default, has an isolated critic check the result, and
   returns a ranked toolkit for this task, then waits for the user before any work starts.
@@ -9,6 +9,7 @@ description: >-
 license: MIT
 compatibility: Needs web search and the ability to spawn an isolated subagent.
 argument-hint: "[+range] [task about to start]"
+disable-model-invocation: true
 ---
 
 # Toolkit

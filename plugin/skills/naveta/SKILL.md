@@ -1,10 +1,11 @@
 ---
 name: naveta
 description: >-
-  Only when the user types /naveta or asks for the naveta skill by name, never on your own initiative. Opens Naveta, the user's vaults (folders of Markdown notes) as editable pages, in the agent's browser panel; opens another folder of vaults, or a single vault, in its own tab; opens a given note; or changes how a desk looks when the user asks in plain words. Sets Naveta up first if it is not installed. Use when the user runs /naveta [folder | open {note} | change to make | setup].
+  Opens Naveta, the user's vaults (folders of Markdown notes) as editable pages, in the agent's browser panel; opens another folder of vaults, or a single vault, in its own tab; opens a given note; or changes how a desk looks when the user asks in plain words. Sets Naveta up first if it is not installed. Use when the user runs /naveta [folder | open {note} | change to make | setup].
 license: MIT
 compatibility: Node 20+, a local Naveta checkout; any coding agent that runs shell commands. A browser panel next to the chat is best; any browser works.
 argument-hint: "[folder | open <note> | change to make | setup]"
+disable-model-invocation: true
 ---
 
 # Naveta
